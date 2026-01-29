@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Live Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top">
+    <input id="liveUrl" placeholder="Canlı yayın linkini yapıştır">
+    <button onclick="connectLive()">Bağlan</button>
+    <span id="status">Bağlı değil</span>
+  </div>
+
+  <div class="main">
+    <div class="chat" id="chat"></div>
+
+    <div class="stats">
+      <div>👥 İzleyici: <span id="viewer">0</span></div>
+      <div>💸 Son Bağış: <span id="gift">Yok</span></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
